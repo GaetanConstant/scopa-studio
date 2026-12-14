@@ -15,6 +15,7 @@ const pages = [
     { file: 'articles/index.html', page: 'articles' },
     { file: 'articles/teletravail-appartement-trop-petit/index.html', page: 'article-appartement-trop-petit' },
     { file: 'articles/coworking-cooperatif/index.html', page: 'article-coworking-cooperatif' },
+    { file: 'articles/freelance-villeurbanne-isolement/index.html', page: 'article-freelance-isolement' },
 ]
 
 const { render } = await import(resolve(ssrDir, 'entry-server.js'))

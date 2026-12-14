@@ -22,6 +22,7 @@ export default defineConfig({
         articles: resolve(__dirname, 'articles/index.html'),
         'article-appartement-trop-petit': resolve(__dirname, 'articles/teletravail-appartement-trop-petit/index.html'),
         'article-coworking-cooperatif': resolve(__dirname, 'articles/coworking-cooperatif/index.html'),
+        'article-freelance-isolement': resolve(__dirname, 'articles/freelance-villeurbanne-isolement/index.html'),
       },
     },
   },

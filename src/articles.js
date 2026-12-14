@@ -121,4 +121,66 @@ export const articles = {
         ],
         liens: ['coworking-lyon', 'bureau-privatif', 'salle-reunion'],
     },
+    'article-freelance-isolement': {
+        path: '/articles/freelance-villeurbanne-isolement/',
+        title: "Freelance à Villeurbanne : comment sortir de l'isolement sans perdre sa liberté ?",
+        description: "En louant un poste en coworking au mois, sans engagement : vous gardez vos clients, vos horaires et vos jours, et vous retrouvez des gens avec qui travailler et déjeuner. À Scopa Studio, à Villeurbanne Gratte-Ciel, un poste coûte 300 € HT par mois sans engagement, ou 250 € HT avec un engagement de 6 mois.",
+        date: '2026-12-14',
+        enBref: [
+            "Trois profils travaillent à Scopa Studio : des indépendants solo, des salariés en télétravail et des dirigeants de petites structures.",
+            "Poste Standard : 300 € HT par mois, sans engagement. Poste Engagé : 250 € HT par mois, avec un engagement de 6 mois.",
+            "Accès 24 h sur 24 et 7 jours sur 7 : vous venez quand vous voulez, sans obligation de venir tous les jours.",
+            "8 postes en espace partagé : un lieu à taille humaine, où l'on se connaît.",
+            "41 rue Paul Verlaine, à Villeurbanne : métro A Gratte-Ciel et tram T6.",
+        ],
+        sections: [
+            {
+                title: "Pourquoi le freelance à domicile finit-il par se sentir seul ?",
+                paragraphs: [
+                    "On s'installe en indépendant pour choisir ses clients, ses horaires et sa façon de travailler. Les premiers mois, travailler de chez soi est un confort. Puis les journées se ressemblent.",
+                    "Personne avec qui prendre un café. Personne à qui montrer un devis avant de l'envoyer. On ne sort plus, on ne s'habille plus vraiment, et la journée n'a plus de début ni de fin.",
+                    "C'est la limite du travail à 100 % à domicile que nous entendons le plus souvent : on se sent seul. Ce qui manque n'est pas un patron ni des horaires imposés. C'est un rythme de travailleur : sortir le matin, déjeuner au restaurant avec des gens, rentrer le soir.",
+                ],
+            },
+            {
+                title: "Un coworking, est-ce renoncer à sa liberté ?",
+                paragraphs: [
+                    "Non, si la formule est souple. À Scopa Studio, le poste Standard est sans engagement : vous louez au mois et vous arrêtez quand vous voulez. Personne ne vous demande de venir tous les jours ni à heure fixe. L'accès est ouvert 24 h sur 24 et 7 jours sur 7.",
+                    "Vous gardez vos clients, vos tarifs et votre organisation. Vous venez les jours où vous en avez besoin, et vous restez chez vous les autres. Un poste à la journée est aussi possible, sur demande et selon les disponibilités.",
+                    "Ce que vous payez, c'est l'accès à un lieu de travail convivial, pas une obligation de présence.",
+                ],
+            },
+            {
+                title: "Que trouve un indépendant à Scopa Studio ?",
+                paragraphs: [
+                    "D'abord, des gens. Le lieu compte 8 postes en espace partagé et un bureau privatif. On y croise des indépendants comme vous, des salariés en télétravail et des dirigeants de petites structures. On se connaît, on déjeune ensemble au restaurant du quartier, et des apéros et des restos réunissent régulièrement les coworkers.",
+                    "Ensuite, de quoi travailler sérieusement. Deux salles d'appels isolées pour vos visios. Une salle de réunion pour 8 personnes, pour recevoir un client ou animer un atelier. La fibre, un copieur, la cuisine équipée, le café et le thé à volonté, la climatisation et le ménage chaque semaine.",
+                    "Enfin, un quartier. Gratte-Ciel, c'est le Théâtre National Populaire, l'avenue Henri-Barbusse, ses cafés, ses boulangeries et ses commerces, à pied depuis le 41 rue Paul Verlaine.",
+                ],
+            },
+            {
+                title: "Combien ça coûte, et quelle formule choisir ?",
+                paragraphs: [
+                    "Le poste Standard coûte 300 € HT par mois, sans engagement. C'est la formule pour tester, ou pour garder toute sa souplesse.",
+                    "Le poste Engagé coûte 250 € HT par mois, avec un engagement de 6 mois. C'est la formule pour ceux qui savent déjà qu'ils resteront.",
+                    "Ces tarifs sont un point de départ. Ils évoluent selon le nombre de postes et le nombre de mois : on en discute ensemble. Pour un indépendant, le poste se finance comme un frais de son activité.",
+                ],
+            },
+            {
+                title: "Le cas d'un développeur indépendant",
+                paragraphs: [
+                    "Un développeur informatique indépendant travaillait chez lui, dans une pièce dont il avait fait son bureau. Avec l'arrivée d'un enfant, la pièce a changé d'usage, et il n'avait plus de place pour travailler.",
+                    "Il a pris un poste au Studio. Il y vient presque tous les jours, et il y a installé ses écrans et son ordinateur : il s'y est fait un poste de travail comme chez lui.",
+                    "Ce qu'il y a gagné, en plus de la place : des collègues. Travailler au milieu d'autres indépendants et salariés lui permet d'être moins isolé, sans rien perdre de sa liberté.",
+                ],
+            },
+        ],
+        faq: [
+            { q: "Faut-il s'engager pour plusieurs mois ?", a: "Non. Le poste Standard est sans engagement, à 300 € HT par mois. L'engagement de 6 mois est une option qui fait passer le poste à 250 € HT par mois." },
+            { q: "Peut-on venir seulement certains jours ?", a: "Oui. Le poste est loué au mois et l'accès est ouvert 24 h sur 24, 7 jours sur 7 : vous venez quand vous voulez. Un poste à la journée est aussi possible, sur demande et selon les disponibilités." },
+            { q: "Peut-on recevoir ses clients au Studio ?", a: "Oui. La salle de réunion accueille jusqu'à 8 personnes, avec un grand écran et un équipement pour la visioconférence. Deux salles d'appels isolées servent aussi pour les visios." },
+            { q: "Peut-on essayer avant de s'engager ?", a: "Oui. Écrivez-nous à studio@scopa.co ou appelez le 06 98 21 09 27 pour convenir d'une visite ou d'une journée d'essai." },
+        ],
+        liens: ['coworking-lyon', 'bureau-privatif'],
+    },
 };
